@@ -1,0 +1,10 @@
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF61"/>
+      <stop offset="100%" stop-color="#a08535"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="6" fill="#142850"/>
+  <text x="16" y="24" font-size="22" font-family="Georgia, serif" font-weight="bold" fill="url(#gold)" text-anchor="middle">金</text>
+</svg>
