@@ -19,7 +19,7 @@ interface ButtonProps {
 }
 
 const variantStyles: Record<ButtonVariant, string> = {
-  primary: 'bg-gold text-white hover:bg-gold-bright focus:ring-2 focus:ring-gold focus:ring-offset-2 shadow-sm hover:shadow-md',
+  primary: 'bg-gold-ink text-white hover:bg-gold focus:ring-2 focus:ring-gold focus:ring-offset-2 shadow-sm hover:shadow-md',
   secondary: 'bg-surface-dark text-text-on-dark hover:bg-navy focus:ring-2 focus:ring-navy focus:ring-offset-2',
   ghost: 'bg-transparent text-text-primary border border-text-primary/20 hover:border-gold hover:text-gold focus:ring-2 focus:ring-gold focus:ring-offset-2',
 }

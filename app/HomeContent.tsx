@@ -74,7 +74,7 @@ const stats = [
   { value: '7+', label: 'Years in quantitative analysis' },
   { value: '4', label: 'Disciplines integrated' },
   { value: '48h', label: 'Average response time' },
-  { value: '95+', label: 'Lighthouse performance target' },
+  { value: '100', label: 'Accessibility & SEO score' },
 ]
 
 const capabilities = [
@@ -183,11 +183,7 @@ export default function HomeContent() {
         <HeroPattern />
 
         <div className="max-w-5xl mx-auto text-center relative z-10">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: 'easeOut' }}
-          >
+          <div>
             {/* Design mark + word mark */}
             <div className="mb-10">
               <BrandLockup variant="hero" size="xl" />
@@ -215,7 +211,7 @@ export default function HomeContent() {
                 What we build
               </Button>
             </div>
-          </motion.div>
+          </div>
         </div>
 
         {/* Scroll indicator */}
@@ -312,7 +308,7 @@ export default function HomeContent() {
               >
                 {/* Connector line (desktop only) */}
                 {index < processSteps.length - 1 && (
-                  <div className="hidden md:block absolute top-6 left-[calc(100%_-_8px)] w-[calc(100%_-_40px)] h-px bg-gold/20" />
+                  <div className="hidden md:block absolute -top-4 left-[calc(100%_-_8px)] w-[calc(100%_-_40px)] h-px bg-gold/20" />
                 )}
                 <div className="text-4xl font-heading text-gold/30 mb-4">{step.number}</div>
                 <h3 className="text-lg font-semibold text-text-on-dark mb-2">{step.title}</h3>
@@ -424,8 +420,7 @@ export default function HomeContent() {
             </div>
 
             <p className="font-heading italic text-2xl md:text-3xl lg:text-4xl text-text-primary leading-relaxed tracking-tight">
-              Backgrounds in aerospace engineering, quantitative analysis, and systems architecture.
-              We bring structure to complexity.
+              I used to think complexity was the problem. It isn&rsquo;t. Complexity is the signal that someone, earlier, stopped paying attention.
             </p>
             <p className="text-text-secondary mt-6">
               — {SITE.founder}, Founder
@@ -512,9 +507,9 @@ export default function HomeContent() {
           {/* Feature cards showcasing the site itself */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { metric: '95+', label: 'Lighthouse score', detail: 'Performance, accessibility, SEO' },
-              { metric: '<2.5s', label: 'Largest contentful paint', detail: 'Optimized fonts, lazy loading' },
-              { metric: '0', label: 'Layout shift', detail: 'Stable, predictable rendering' },
+              { metric: '100', label: 'Accessibility · SEO · Best Practices', detail: 'Lighthouse mobile audit' },
+              { metric: '1.2s', label: 'Largest contentful paint', detail: 'Observed, well under 2.5s target' },
+              { metric: '0', label: 'Cumulative layout shift', detail: 'Stable, predictable rendering' },
             ].map((card, i) => (
               <motion.div
                 key={card.label}
